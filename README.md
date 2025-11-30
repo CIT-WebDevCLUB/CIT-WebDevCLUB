@@ -1,16 +1,30 @@
-## Hi there 👋
+<h1 align="center">🚀 Welcome to the Web Dev Club!</h1>
+<p align="center">Where creativity meets code ✨</p>
 
-<!--
-**CIT-WebDevCLUB/CIT-WebDevCLUB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🔥 What We’re All About
+- 🧩 Creative coding  
+- 🎨 Modern UI/UX  
+- 💻 Frontend • Backend • Full-stack  
+- 🤝 Team Collabs  
+- 🧠 Learning cool tech together  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌈 Our Stack
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vue,nodejs,express,tailwind,figma,firebase,git,github,vercel" />
+
+---
+
+## 🏆 Projects & Activities
+🛠️ Building real-world apps  
+🎓 Member-led workshops  
+🐙 Open-source contributions  
+💬 Club discussions & meetups  
+
+---
+
+## 🌟 Want to Join?
+We’re a friendly community for anyone passionate about building for the web.  
+Come code with us! 😄
